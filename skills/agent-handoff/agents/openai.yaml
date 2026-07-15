@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Handoff"
+  short_description: "Create verifiable handoffs between AI agents"
+  default_prompt: "Use $agent-handoff to prepare a complete, evidence-based handoff for the next agent."
